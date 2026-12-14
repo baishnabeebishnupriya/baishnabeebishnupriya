@@ -92,4 +92,3 @@ A dark clock, calendar and study-focus system for the web and Android.
 
 <img src="./assets/footer.svg" width="100%" alt="still figuring things out. still building anyway.">
 
-
